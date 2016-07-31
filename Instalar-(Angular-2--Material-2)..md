@@ -1,4 +1,4 @@
-Instalar angular 2 material
+#Instalar angular 2 material
 
 ```
 npm install --save @angular2-material/core @angular2-material/button @angular2-material/card
@@ -39,4 +39,21 @@ const materialPkgs:string[] = [
 materialPkgs.forEach((pkg) => {
   packages[`@angular2-material/${pkg}`] = {main: `${pkg}.js`};
 });
+```
+
+# Instalar el componente de checkBox.
+
+Lo primero que hacemos es instalarlo.
+```
+npm install --save @angular2-material/checkbox 
+```
+
+Ponemos la dependencia.
+```typescript
+const materialPkgs:string[] = [
+'core',
+'button',
+'card',
+'checkbox'
+];
 ```

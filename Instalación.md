@@ -32,3 +32,7 @@ Instalar una aplicación.
 ## Descargar la aplicación.
 
 Es descargar una aplicación de nuestro proyecto.
+
+```
+git clone 
+```

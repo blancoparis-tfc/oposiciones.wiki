@@ -28,6 +28,8 @@ export const appRouterProviders = [
 
 > Aqui es donde iremos poniendo las diferentes rutas.
 
+> Si no definimos la ruta '', nos dara un error al arrancar al menos en la versión rc.4.
+
 ## Cargar las rutas en angular 2
 
 En este apartado es un configuración, donde cargaremos los datos en angular 2.
@@ -47,3 +49,15 @@ if (environment.production) {
 
 bootstrap(AppComponent,[appRouterProviders]);
 ```
+## Indicar la región de pantalla 
+
+En nuestro caso lo vamos hacer en la región de pantalla
+
+```html
+<md-toolbar color="primary">
+
+  <span>{{title}}</span>
+</md-toolbar>
+
+<router-outlet></router-outlet>
+``` 

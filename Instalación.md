@@ -42,5 +42,6 @@ git clone https://github.com/blancoparis-tfc/oposiciones.git
 Una vez descargada la aplicación acedemos al directorio (oposiciones/cliente) y instalamos los paquetes de npm.
 
 ```
-npm install
+sudo npm install
+sudo npm install -g angular-cli
 ```

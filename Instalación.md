@@ -45,3 +45,10 @@ Una vez descargada la aplicación acedemos al directorio (oposiciones/cliente) y
 sudo npm install
 sudo npm install -g angular-cli
 ```
+
+## Arrancar la aplicación
+
+Aqui simplemente vamos a utilizar la herramienta angularCli.
+```
+ng server
+```

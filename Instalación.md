@@ -24,3 +24,11 @@ La aplicación para descargar los fuentes
 sudo apt-get update 
 sudo apt-get install git-core
 ```
+
+# Instalar la aplicación
+
+Instalar una aplicación.
+
+## Descargar la aplicación.
+
+Es descargar una aplicación de nuestro proyecto.

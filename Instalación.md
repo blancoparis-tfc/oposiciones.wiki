@@ -34,5 +34,13 @@ Instalar una aplicación.
 Es descargar una aplicación de nuestro proyecto.
 
 ```
-git clone 
+git clone https://github.com/blancoparis-tfc/oposiciones.git
+```
+
+## Instalar la aplicación.
+
+Una vez descargada la aplicación acedemos al directorio (oposiciones/cliente) y instalamos los paquetes de npm.
+
+```
+npm install
 ```

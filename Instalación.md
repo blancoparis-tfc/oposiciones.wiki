@@ -16,3 +16,11 @@ sudo apt-get install build-essential
 ```
 
 > En mi instalación en una versión virgen de ubuntu, tenia que instalar el comando curl, que no suele venir en los manuales estandar.
+
+## git
+
+La aplicación para descargar los fuentes
+```
+sudo apt-get update 
+sudo apt-get install git-core
+```

@@ -5,3 +5,8 @@ Lo primero que tenemos que hacer el instalar.
  sudo apt-get install mysql-server
 ```
 > Te aparece la opción, para poner contraseña mysql.
+
+Ahora configuramos la B.D.
+```
+sudo mysql_install_db
+```

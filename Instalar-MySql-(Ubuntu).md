@@ -17,4 +17,10 @@ Confugurar la seguridad mysql
 sudo mysql_secure_installation
 ```
 
+# Entrar en el cliente
 
+Vamos a ver como entrar en el cliente
+```
+mysql -u root -p
+```
+> Nos pedira la contraseña y podremos actualizar la contraseña.

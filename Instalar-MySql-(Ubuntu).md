@@ -16,6 +16,9 @@ Confugurar la seguridad mysql
 ```
 sudo mysql_secure_installation
 ```
+# Instalar en windows (Cliente)
+
+http://dev.mysql.com/downloads/file/?id=463707
 
 # Entrar en el cliente
 

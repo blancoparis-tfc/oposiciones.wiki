@@ -24,3 +24,19 @@ Vamos a ver como entrar en el cliente
 mysql -u root -p
 ```
 > Nos pedira la contraseña y podremos actualizar la contraseña.
+
+# Comando del servidor
+
+## Status
+
+```
+sudo service mysql status
+```
+## Parar
+```
+sudo service mysql stop
+```
+## Arrancar
+```
+sudo service muysql start
+```

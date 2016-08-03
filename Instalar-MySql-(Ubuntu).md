@@ -43,3 +43,10 @@ sudo service mysql stop
 ```
 sudo service muysql start
 ```
+
+# Crear un usuario en ubuntu
+
+```
+CREATE USER 'oposiciones'@'localhost'
+  IDENTIFIED BY 'new_password'
+```

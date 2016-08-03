@@ -10,3 +10,11 @@ Ahora configuramos la B.D.
 ```
 sudo mysql_install_db
 ```
+
+Confugurar la seguridad mysql
+
+```
+sudo mysql_secure_installation
+```
+
+

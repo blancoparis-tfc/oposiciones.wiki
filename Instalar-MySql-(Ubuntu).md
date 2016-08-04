@@ -90,7 +90,7 @@ CREATE USER 'oposiciones'@'localhost'
 
 poner las dependencias ()
 build.gradle
-``` grooby
+``` groovy
     compile 'org.springframework.boot:spring-boot-starter-data-jpa'
     compile 'mysql:mysql-connector-java:5.1.39'
 ```

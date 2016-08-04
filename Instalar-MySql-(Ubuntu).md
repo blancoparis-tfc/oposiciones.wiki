@@ -28,7 +28,7 @@ bind-address = 0.0.0.0;
 ## Darle permisos a los usuarios
 
 Para poder acceder desde fuera tenemos que darle permisos, para que pueda acceder desde fuera con el siguiente comando.
-```
+``` sql
 GRANT ALL ON *.* TO 'oposiciones'@'%' IDENTIFIED BY '***' WITH GRANT OPTION;
 FLUSH PRIVILEGES; 
 ```
@@ -39,6 +39,19 @@ FLUSH PRIVILEGES;
 # Instalar en windows (Cliente)
 
 http://dev.mysql.com/downloads/file/?id=463707
+
+## Crear la B.D.
+
+### Crear la B.D.
+
+``` sql
+CREATE DATABASE oposiciones;
+```
+
+### Le indicamos que esta sera la B.D.
+``` sql
+use oposiciones;
+```
 
 # Entrar en el cliente
 

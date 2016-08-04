@@ -83,3 +83,31 @@ sudo service muysql start
 CREATE USER 'oposiciones'@'localhost'
   IDENTIFIED BY 'new_password'
 ```
+
+# Configurar Mysql en (Spring-boot)
+
+## Configuración
+
+poner las dependencias ()
+build.gradle
+``` grooby
+    compile 'org.springframework.boot:spring-boot-starter-data-jpa'
+    compile 'mysql:mysql-connector-java:5.1.39'
+```
+
+## Configuración (yml)
+```yml
+spring:
+  datasource:
+    url: jdbc:mysql://192.168.1.37:3306/oposiciones?useSSL=false
+    username: oposiciones
+    password: ***
+    driver-class-name: com.mysql.jdbc.Driver
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL5Dialect
+        show_sql: true
+        hbm2ddl:
+          auto: create
+```

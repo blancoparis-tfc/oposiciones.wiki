@@ -16,6 +16,26 @@ Confugurar la seguridad mysql
 ```
 sudo mysql_secure_installation
 ```
+# Configurar el acceso remoto:
+
+## Activar el puerto 3306
+
+Para lo cual simplemente tenemos que poner en el fichero de configuración **/etc/mysql/mysql.conf.d/mysqld.cnf**
+la siguiente parametrización
+```
+bind-address = 0.0.0.0;
+```
+## Darle permisos a los usuarios
+
+Para poder acceder desde fuera tenemos que darle permisos, para que pueda acceder desde fuera con el siguiente comando.
+```
+GRANT ALL ON *.* TO 'oposiciones'@'%' IDENTIFIED BY '***' WITH GRANT OPTION;
+FLUSH PRIVILEGES; 
+```
+> Con este comando le damos los permisos para poder trabajar.
+
+> Si no ha dada ningun problema ya podremos remotamente a nuestra B.D. si la queremos tener en otro sitio la B.D.
+
 # Instalar en windows (Cliente)
 
 http://dev.mysql.com/downloads/file/?id=463707
